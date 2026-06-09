@@ -42,3 +42,6 @@ pytest test_supermercado.py -v
 
 El pipeline de GitHub Actions se activa automáticamente en cada Pull Request hacia `main`.  
 El merge solo se permite si todos los tests pasan correctamente.
+
+## Autor
+Exequiel Cortesi
