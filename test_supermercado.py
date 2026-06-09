@@ -13,7 +13,7 @@ class TestCalcularImporte(unittest.TestCase):
 
     def test_importe_correcto(self):
         """Multiplicación normal de cantidad por precio."""
-        self.assertAlmostEqual(calcular_importe(3, 100.0), 300.0)
+        self.assertAlmostEqual(calcular_importe(3, 100.0), 999.0)  # ERROR INTENCIONAL
 
     def test_importe_con_decimales(self):
         """Importe con precio decimal."""
